@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Calculator CLI App
 
 A simple command-line calculator built using Python. It performs basic arithmetic operations through a menu-driven interface.
@@ -32,3 +33,7 @@ Choose an operation from the menu (1–5), enter two numbers, and view the resul
 ## Author
 
 Hrushikesh Anumula
+=======
+# ELEVATELABS_TASK
+Calculator CLI app using python
+>>>>>>> 8ed8149c96c2075e70c599c81301af14d850b867
